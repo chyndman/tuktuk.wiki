@@ -22,38 +22,46 @@ A player has a balance of Amethysts which are the primary victory points in AoT.
 
 ### Nuclear Anhks
 
-A player has a balance of Nuclear Anhks which are needed to obtain Amethysts.
+A player has a balance of Nuclear Anhks which are needed to obtain Amethysts through the Irradiation mechanic.
 
 ### Bandits
 
 A player has a standing army of bandits used for attack and defense. Bandits can be purchased with Tukens at any time. There are two Bandit types:
 
 ```
-Spearman - melee infantry
+Spearman
 -------------------------
 Price                ₺140
 HP                     14
-Dmg to Spearmen         1
-Dmg to Archers          1
+Dmg to Spearman         1
+Dmg to Archer           1
 ```
 
 ```
-Archers - ranged infantry
+Archer
 -------------------------
 Price                ₺172
 HP                     11
-Dmg to Spearmen         2
-Dmg to Archers          1
+Dmg to Spearman         2
+Dmg to Archer           1
 ```
 
 ## Mechanics
 
 ### Base
 
-Your Base is an abstract location which houses your resources and encompasses your Tuken Mine as well as a Vault. Nuclear Anhks you possess can either be located in your Vault or in your Tuken Mine.
+Your Base is an abstract location which houses your resources and encompasses your Tuken Mine as well as a Vault. Nuclear Anhks you possess can either be located in your Vault or in your Tuken Mine. Any bandit units in your army are stationed at your Base, and all of them will defend during a raid.
 
 ### Joining
 
 Upon joining, your Tuken balance is reset to ₺0 (so that non-participants can't later join a game with an unfair advantage). You also spawn with an initial Bandit army of 3 spearmen and 2 archers, and with one Nuclear Anhk in your Vault.
 
+### Mining
 
+As with non-participants, using `/tuken mine` will normally add a random number of Tukens to your Tuken balance. The number is sampled from a normal distribution with a mean of ₺1,002 and a standard deviation of ₺128. Mining has a cooldown of 4 hours.
+
+#### Irradiation
+
+Use the `/tuken irradiate` command to specify the number of Nuclear Anhks to station at your Mine to irradiate the deposit. The command can also be used to recall the Anhks to your vault. In either case, **moving Anhks will put your mine on cooldown**. A maximum of 4 Anhks can be stationed at the Mine.
+
+Once you mine the irradiated deposit, for each stationed Nuclear Anhk, ₺200 of the Tukens you would've normally received from mining are converted to 1 Amethyst. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600.
