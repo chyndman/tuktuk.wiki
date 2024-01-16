@@ -26,7 +26,7 @@ A player has a balance of Nuclear Anhks which are needed to obtain Amethysts thr
 
 ### Bandits
 
-A player has a standing army of bandits used for attack and defense. Bandits can be purchased with Tukens at any time. There are two Bandit types:
+A player has a standing army of bandits used for attack and defense. Bandits can be purchased with Tukens at any time. There are two Bandit types: the Spearman and the Archer.
 
 ```
 Spearman
@@ -65,3 +65,13 @@ As with non-participants, using `/tuken mine` will normally add a random number 
 Use the `/tuken irradiate` command to specify the number of Nuclear Anhks to station at your Mine to irradiate the deposit. The command can also be used to recall the Anhks to your vault. In either case, **moving Anhks will put your mine on cooldown**. A maximum of 4 Anhks can be stationed at the Mine.
 
 Once you mine the irradiated deposit, for each stationed Nuclear Anhk, ₺200 of the Tukens you would've normally received from mining are converted to 1 Amethyst. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600.
+
+After mining, all Nuclear Anhks are recalled to your Vault.
+
+### Raiding
+
+Use the `/bandit raid` command to attack another player's base. The player using the command is the Attacker and the other player is the Defender. The Attacker specifies the number of spearmen and archers to dispatch to the battle. The Defender's entire standing army is dispatched to the battle. The battle is resolved by simulating repeated simultaneous turns and ends when one side loses all of their units.
+
+If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units), the raiders capture all Nuclear Anhks stationed in the Defender's Tuken Mine and they are placed in the Attacker's Vault. 
+
+For each surviving unit in the raiding party, there is a 100% chance they return to Base. This chance is reduced by 20 percentage points for each Nuclear Ankh captured.
