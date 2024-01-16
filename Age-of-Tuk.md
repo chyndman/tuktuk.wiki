@@ -58,7 +58,7 @@ Upon joining, your Tuken balance is reset to ₺0 (so that non-participants can'
 
 ### Mining
 
-As with non-participants, using `/tuken mine` will normally add a random number of Tukens to your Tuken balance. The number is sampled from a normal distribution with a mean of ₺1,002 and a standard deviation of ₺128. Mining has a cooldown of 4 hours.
+As with non-participants, using `/tuken mine` will normally add a random number of Tukens to your Tuken balance. The number is sampled from a normal distribution with a mean of ₺1,024 and a standard deviation of ₺128. Mining has a cooldown of 4 hours.
 
 #### Irradiation
 
