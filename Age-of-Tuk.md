@@ -50,7 +50,7 @@ Dmg to Archer           1
 
 ### Cycle
 
-Some commands in AoT don't have immediate effect; these are "priming" commands which prime an action to take place at the end of a daily cycle. The server members agree on a range of time during the day (such as 8:00 PM to 10:00 PM in a common time zone) in which any player is allowed to issue the `/aot cycle` command to resolve all primed commands.
+Some commands in AoT don't have immediate effect; these are "priming" commands which prime an action to take place at the start of a daily cycle. The server members agree on a range of time during the day (such as 8:00 PM to 10:00 PM in a common time zone) in which any player is allowed to issue the `/aot cycle` command to start a new cycle and resolve all primed commands. During this window, until this command is used, the game enters a "cycle lockout" state.
 
 ### Base
 
@@ -66,16 +66,18 @@ As with non-participants, using `/tuken mine` will normally add a random number 
 
 #### Irradiation
 
-Use the `/tuken irradiate` command to specify the number of Nuclear Anhks to station at your Mine to irradiate the deposit. The command can also be used to recall the Anhks to your vault. In either case, **moving Anhks will put your mine on cooldown**. A maximum of 4 Anhks can be stationed at the Mine.
+For each Nuclear Ankh stationed at your Tuken Mine, ₺200 of the Tukens you would've normally received from mining are converted to 1 Amethyst. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600.
 
-Once you mine the irradiated deposit, for each stationed Nuclear Anhk, ₺200 of the Tukens you would've normally received from mining are converted to 1 Amethyst. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600.
-
-After mining, all Nuclear Anhks are recalled to your Vault.
+Use the priming `/aot vault` command to specify whether one Ankh should be in your Vault instead of at the Mine at the start of the next cycle.
 
 ### Raiding
 
-Use the `/bandit raid` command to attack another player's base. The player using the command is the Attacker and the other player is the Defender. The Attacker specifies the number of spearmen and archers to dispatch to the battle. The Defender's entire standing army is dispatched to the battle. The battle is resolved by simulating repeated simultaneous turns and ends when one side loses all of their units.
+Use the priming `/bandit raid` command to stage an attack another player's base. The player using the command is the Attacker and the other player is the Defender. The Attacker specifies the number of spearmen and archers to dispatch to the battle. The Defender's entire standing army is dispatched to the battle. The battle is resolved by simulating repeated simultaneous turns and ends when one side loses all of their units.
 
 If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units), the raiders capture all Nuclear Anhks stationed in the Defender's Tuken Mine and they are placed in the Attacker's Vault. 
 
 For each surviving unit in the raiding party, there is a 100% chance they return to Base. This chance is reduced by 20 percentage points for each Nuclear Ankh captured.
+
+## Cycle Resolution
+
+
