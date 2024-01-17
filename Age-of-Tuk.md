@@ -50,7 +50,7 @@ Dmg to Archer           1
 
 ### Cycle
 
-Some commands in AoT don't have immediate effect; these are "priming" commands which prime an action to take place at the start of a daily cycle. The server members agree on a range of time during the day (such as 8:00 PM to 10:00 PM in a common time zone) in which any player is allowed to issue the `/aot cycle` command to start a new cycle and resolve all primed commands. During this window, until this command is used, the game enters a "cycle lockout" state.
+Some commands in AoT don't have immediate effect; these are "priming" commands which prime an action to take place at the start of a daily cycle. The server members agree on a range of time during the day (such as 8:00 PM to 10:00 PM in a common time zone) in which any player is allowed to issue the `/aot cycle` command to start a new cycle and resolve all primed commands. During this window, until this command is used, the game enters a "cycle lockout" state where some commands are denied.
 
 ### Base
 
@@ -72,12 +72,19 @@ Use the priming `/aot vault` command to specify whether one Ankh should be in yo
 
 ### Raiding
 
-Use the priming `/bandit raid` command to stage an attack another player's base. The player using the command is the Attacker and the other player is the Defender. The Attacker specifies the number of spearmen and archers to dispatch to the battle. The Defender's entire standing army is dispatched to the battle. The battle is resolved by simulating repeated simultaneous turns and ends when one side loses all of their units.
+Use the priming `/bandit raid` command to schedule an attack another player's base at the start of the next cycle. The player using the command is the Attacker and the other player is the Defender. A player can only schedule one attack per cycle.
 
-If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units), the raiders capture all Nuclear Anhks stationed in the Defender's Tuken Mine and they are placed in the Attacker's Vault. 
+The Attacker specifies the number of spearmen and archers to dispatch to the battle. Any unit at the Defender's base (which aren't staged for an attack of their own) is dispatched to the battle. The battle is resolved by simulating repeated simultaneous turns and ends when one side loses all of their units.
+
+If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units), the raiders capture all Nuclear Anhks stationed in the Defender's Tuken Mine and station them in their own Mine.
 
 For each surviving unit in the raiding party, there is a 100% chance they return to Base. This chance is reduced by 20 percentage points for each Nuclear Ankh captured.
 
 ## Cycle Resolution
 
+The `/aot cycle` command causes a new cycle to start. When the cycle starts, primed commands are resolved as follows:
 
+1. For each primed `/aot vault` command, the given number of Ankhs (0 or 1) is stored in the player's Vault.
+2. For each player, if there are two or more primed `/bandit raid` commands to attack that player, all of those commands are canceled entirely (the bandits assigned to the raid revert to defending their base).
+3. Each remaining primed `/bandit raid` command is resolved as a battle (defined in Raiding above).
+4. Each primed `/aot vault` command is resolved again. This allows a player who had no Ankhs at all in their base to stash one in the Vault if they win a battle and capture an Ankh.
