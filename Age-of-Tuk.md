@@ -18,7 +18,7 @@ A player has a balance of Tukens which are the central currency of the Tuk-Tuk b
 
 ### Amethysts
 
-A player has a balance of Amethysts which are the primary victory points in AoT. **The first player to obtain a balance of 8 Amethysts wins.**
+A player has a balance of Amethysts which are the primary victory points in AoT. **The first player to obtain a balance of 20 Amethysts wins.**
 
 ### Nuclear Anhks
 
@@ -48,9 +48,13 @@ Dmg to Archer           1
 
 ## Mechanics
 
+### Cycle
+
+Some commands in AoT don't have immediate effect; these are "priming" commands which prime an action to take place at the end of a daily cycle. The server members agree on a range of time during the day (such as 8:00 PM to 10:00 PM in a common time zone) in which any player is allowed to issue the `/aot cycle` command to resolve all primed commands.
+
 ### Base
 
-Your Base is an abstract location which houses your resources and encompasses your Tuken Mine as well as a Vault. Nuclear Anhks you possess can either be located in your Vault or in your Tuken Mine. Any bandit units in your army are stationed at your Base, and all of them will defend during a raid.
+Your Base is an abstract location which houses your resources and encompasses your Tuken Mine. At most one Nuclear Ankh can be stored in your Value; all other Ankhs are station at the Tuken Mine. Any bandit units in your army are stationed at your Base.
 
 ### Joining
 
