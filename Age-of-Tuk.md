@@ -18,7 +18,7 @@ A player has a balance of Tukens which are the central currency of the Tuk-Tuk b
 
 ### Amethysts
 
-A player has a balance of Amethysts which are the primary victory points in AoT. **The first player to obtain a balance of 20 Amethysts wins.**
+A player has a balance of Amethysts which are the primary victory points in AoT. **The first player to obtain a balance of 20 Amethysts wins.** As a matter of design, there is no way for an Amethyst to be lost or stolen from a player, to ensure forward progress in the game.
 
 ### Nuclear Anhks
 
@@ -54,11 +54,11 @@ Some commands in AoT don't have immediate effect; these are "priming" commands w
 
 ### Base
 
-Your Base is an abstract location which houses your resources and encompasses your Tuken Mine. At most one Nuclear Ankh can be stored in your Value; all other Ankhs are station at the Tuken Mine. Any bandit units in your army are stationed at your Base.
+Your Base is an abstract location which houses your resources and encompasses your Tuken Mine. All Nuclear Ankhs you have are stationed at the Tuken Mine. You cannot possess more than 4 Ankhs. Any bandit units in your army are stationed at your Base.
 
 ### Joining
 
-Upon joining, your Tuken balance is reset to ₺0 (so that non-participants can't later join a game with an unfair advantage). You also spawn with an initial Bandit army of 3 spearmen and 2 archers, and with one Nuclear Anhk in your Vault.
+Upon joining, your Tuken balance is reset to ₺0 (so that non-participants can't later join a game with an unfair advantage). You also spawn with an initial Bandit army of 3 spearmen and 2 archers.
 
 ### Mining
 
@@ -66,7 +66,9 @@ As with non-participants, using `/tuken mine` will normally add a random number 
 
 #### Irradiation
 
-For each Nuclear Ankh stationed at your Tuken Mine, ₺200 of the Tukens you would've normally received from mining are converted to 1 Amethyst. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600. The Amethyst conversion will occur even if you roll a Tuken yield below the total conversion amount.
+For each Nuclear Ankh stationed at your Tuken Mine, ₺200 of the Tukens you would've normally received from mining are converted to 1 Amethyst. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600.
+
+If you roll a Tuken amount under the total needed for conversion, each conversion will have a percentage chance of succeeding
 
 Use the priming `/aot vault` command to specify whether one Ankh should be in your Vault instead of at the Mine at the start of the next cycle.
 
