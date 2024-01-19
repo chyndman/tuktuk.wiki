@@ -90,9 +90,11 @@ For each surviving unit in the raiding party, there is a 100% chance they return
 
 ## Cycle Resolution
 
-The `/aot cycle` command causes a new cycle to start. When the cycle starts, primed commands are resolved as follows:
+The `/aot cycle` command causes a new cycle to start. When the cycle starts, primed commands (currently just `/bandit raid` are resolved as follows:
 
-1. For each primed `/aot vault` command, the given number of Ankhs (0 or 1) is stored in the player's Vault.
-2. For each player, if there are two or more primed `/bandit raid` commands to attack that player, all of those commands are canceled entirely (the bandits assigned to the raid revert to defending their base).
-3. Each remaining primed `/bandit raid` command is resolved as a battle (defined in Raiding above).
-4. Each primed `/aot vault` command is resolved again. This allows a player who had no Ankhs at all in their base to stash one in the Vault if they win a battle and capture an Ankh.
+1. For each player, if there are two or more primed `/bandit raid` commands to attack that player, all of those commands are canceled entirely (the bandits assigned to the raid revert to defending their base).
+2. Each remaining primed `/bandit raid` command is resolved as a battle (defined in Raiding above).
+
+### Irradiation with newly captured Ankhs
+
+If a player's mine is on cooldown when a new cycle starts, and that player also captures Nuclear Anhks in a raid, a percentage chance of failure to irradiate Tukens into Amethysts proportional to the remaining cooldown is applied to those Anhks for the next of `/tuken mine`. For example, if an Ankh is captured exactly one hour after mining, there are 3 hours out of 4 left in the mining cooldown so that Ankh has a 75% chance of failing to irradiate.
