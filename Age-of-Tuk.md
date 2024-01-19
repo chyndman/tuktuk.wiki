@@ -60,17 +60,23 @@ Your Base is an abstract location which houses your resources and encompasses yo
 
 Upon joining, your Tuken balance is reset to ₺0 (so that non-participants can't later join a game with an unfair advantage). You also spawn with an initial Bandit army of 3 spearmen and 2 archers.
 
+### Ankhtion
+
+Nuclear Ankhs enter the game through a chaotic auction system known as Ankhtion (get it?). Only one Ankh is sold per Ankhtion. The first Ankhtion starts when a second player enters the game with `/aot join`. Use the `/ankhtion view` to check the current price and other status. You can then use `/ankhtion buy` to buy at that price, unless you are at maximum Ankh capacity. Both commands are ephemeral (visible only to the player that uses it).
+
+The Ankhtion very roughly follows a Dutch auction system; the price lowers over time but randomly fluctuates on the way down. At the start of the Ankhtion, the initial price is ₺16,000. Over a period of about 36 hours, the price will jump around but trend towards a reserve price of ₺2,000.
+
+Once an Ankh is bought at Ankhtion, there is a cooldown before the next Anhkion starts equal to 2 hours per Ankh in play.
+
 ### Mining
 
-As with non-participants, using `/tuken mine` will normally add a random number of Tukens to your Tuken balance. The number is sampled from a normal distribution with a mean of ₺1,024 and a standard deviation of ₺128. Mining has a cooldown of 4 hours.
+As with non-participants, using `/tuken mine` will normally add a random number of Tukens to your Tuken balance. The number is sampled from a normal distribution with a mean of ₺1,200 and a standard deviation of ₺80. Mining has a cooldown of 4 hours.
 
 #### Irradiation
 
 For each Nuclear Ankh stationed at your Tuken Mine, ₺200 of the Tukens you would've normally received from mining are converted to 1 Amethyst. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600.
 
-If you roll a Tuken amount under the total needed for conversion, each conversion will have a percentage chance of succeeding
-
-Use the priming `/aot vault` command to specify whether one Ankh should be in your Vault instead of at the Mine at the start of the next cycle.
+If you roll a Tuken amount under the total needed for conversion, each conversion has a chance of failing based on the shortfall. For example, a roll of ₺700 while you have 4 Ankhs which requires ₺800 will net no Tukens and each conversion will have a 12.5% chance of failing.
 
 ### Raiding
 
