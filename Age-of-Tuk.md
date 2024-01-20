@@ -50,7 +50,9 @@ Dmg to Archer           1
 
 ### Cycle
 
-Some commands in AoT don't have immediate effect; these are "priming" commands which prime an action to take place at the start of a daily cycle. The server members agree on a range of time during the day (such as 8:00 PM to 10:00 PM in a common time zone) in which any player is allowed to issue the `/aot cycle` command to start a new cycle and resolve all primed commands. During this window, until this command is used, the game enters a "cycle lockout" state where some commands are denied.
+Some commands in AoT don't have immediate effect; these are "priming" commands which prime an action to resolve at the start of a daily cycle. The players decide on a time during the day at which they want to have each cycle start.
+
+To start a new cycle, two players need to use the `/aot cycle` command within 2 minutes of each other. Once the second command is used, all primed commands are resolved and presented as a response to the command for all to see. Then the command goes on cooldown for 18 hours.
 
 ### Base
 
@@ -58,7 +60,7 @@ Your Base is an abstract location which houses your resources and encompasses yo
 
 ### Joining
 
-Upon joining, your Tuken balance is reset to ₺0 (so that non-participants can't later join a game with an unfair advantage). You also spawn with an initial Bandit army of 3 spearmen and 2 archers.
+Upon joining with `/aot join`, your Tuken balance is reset to ₺0 (so that non-participants can't later join a game with an unfair advantage). Your balances for Nuclear Anhks and Amethysts are also reset, and you spawn with an initial Bandit army of 3 spearmen and 2 archers. You cannot use this command if you have any bandits.
 
 ### Ankhtion
 
@@ -66,7 +68,7 @@ Nuclear Ankhs enter the game through a chaotic auction system known as Ankhtion 
 
 The Ankhtion very roughly follows a Dutch auction system; the price lowers over time but randomly fluctuates on the way down. At the start of the Ankhtion, the initial price is ₺16,000. Over a period of about 36 hours, the price will jump around but trend towards a reserve price of ₺2,000, at which it will stay until purchased.
 
-There is a cooldown after purchasing the Ankh before the next Anhkion starts, equal to 2 hours per Ankh in play.
+There is a cooldown after purchasing the Ankh before the next Anhktion starts, equal to 2 hours per Ankh in play.
 
 ### Mining
 
