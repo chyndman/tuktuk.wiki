@@ -86,7 +86,7 @@ Use the priming `/bandit raid` command to schedule an attack another player's ba
 
 The Attacker specifies the number of spearmen and archers to dispatch to the battle. Any unit at the Defender's base (which aren't staged for an attack of their own) is dispatched to the battle. The battle is resolved by simulating repeated simultaneous turns and ends when one side loses all of their units.
 
-If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units), the raiders capture all Nuclear Anhks stationed in the Defender's Tuken Mine and station them in their own Mine.
+If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units and at least one Attacker unit survives), the raiders capture all Nuclear Anhks stationed in the Defender's Tuken Mine and station them in their own Mine.
 
 For each surviving unit in the raiding party, there is a 100% chance they return to Base. This chance is reduced by 20 percentage points for each Nuclear Ankh captured.
 
