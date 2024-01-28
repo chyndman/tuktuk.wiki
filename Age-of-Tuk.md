@@ -97,6 +97,6 @@ The `/aot cycle` command causes a new cycle to start. When the cycle starts, pri
 1. For each player, if there are two or more primed `/bandit raid` commands to attack that player, all of those commands are canceled entirely (the bandits assigned to the raid revert to defending their base).
 2. Each remaining primed `/bandit raid` command is resolved as a battle (defined in Raiding above).
 
-### Irradiation with newly captured Ankhs
+### Captured Ankhs
 
-If a player's mine is on cooldown when a new cycle starts, and that player also captures Nuclear Anhks in a raid, a percentage chance of failure to irradiate Tukens into Amethysts proportional to the remaining cooldown is applied to those Anhks for the next of `/tuken mine`. For example, if an Ankh is captured exactly one hour after mining, there are 3 hours out of 4 left in the mining cooldown so that Ankh has a 75% chance of failing to irradiate.
+If a player's mine is on cooldown when a new cycle starts, and that player also captures Nuclear Anhks in a raid, the captured Ankhs are withheld from irradiating the mine until after the Tuken deposit is mined once.
