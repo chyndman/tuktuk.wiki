@@ -58,9 +58,9 @@ To start a new cycle, two players need to use the `/aot cycle` command within 2 
 
 Your Base is an abstract location which houses your resources and encompasses your Tuken Mine. All Nuclear Ankhs you have are stationed at the Tuken Mine. You cannot possess more than 4 Ankhs. Any bandit units in your army are stationed at your Base.
 
-### Joining
+### Joining/Leaving
 
-Upon joining with `/aot join`, your Tuken balance is reset to ₺0 (so that non-participants can't later join a game with an unfair advantage). Your balances for Nuclear Anhks and Amethysts are also reset, and you spawn with an initial Bandit army of 3 spearmen and 2 archers. You cannot use this command if you have any bandits.
+Upon joining with `/aot join`, your Tuken balance is reset to ₺1,200 (the mining mean) and your mine is put on cooldown. You spawn with no Amethysts, Ankhs, or bandit units.
 
 ### Ankhtion
 
