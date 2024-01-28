@@ -76,7 +76,7 @@ As with non-participants, using `/tuken mine` will normally add a random number 
 
 #### Irradiation
 
-For each Nuclear Ankh stationed at your Tuken Mine, ₺200 of the Tukens you would've normally received from mining are converted to 1 Amethyst. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600.
+For each Nuclear Ankh stationed at your Tuken Mine, ₺200 of the Tukens you would've normally received from mining are irradiated causing 1 Amethyst to be mined instead. The full ₺200 must be available for the conversion to take place. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600. If you have 4 Ankhs but the Tuken yield roll is ₺700, mining yields 3 Amethysts and ₺100.
 
 If you roll a Tuken amount under the total needed for conversion, each conversion has a chance of failing based on the shortfall. For example, a roll of ₺700 while you have 4 Ankhs which requires ₺800 will net no Tukens and each conversion will have a 12.5% chance of failing.
 
