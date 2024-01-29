@@ -52,7 +52,7 @@ Dmg to Archer           1
 
 Some commands in AoT don't have immediate effect; these are "priming" commands which prime an action to resolve at the start of a daily cycle. The players decide on a time during the day at which they want to have each cycle start.
 
-To start a new cycle, two players need to use the `/aot cycle` command within 2 minutes of each other. Once the second command is used, all primed commands are resolved and presented as a response to the command for all to see. Then the command goes on cooldown for 18 hours.
+To start a new cycle, two players need to use the `/aot cycle` command within 10 minutes of each other. Once the second command is used, all primed commands are resolved and presented as a response to the command for all to see. Then the command goes on cooldown for 18 hours.
 
 ### Base
 
