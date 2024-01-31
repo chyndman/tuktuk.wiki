@@ -86,7 +86,7 @@ The Attacker specifies the number of spearmen and archers to dispatch to the bat
 
 If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units and at least one Attacker unit survives), the raiders capture all Nuclear Anhks stationed in the Defender's Tuken Mine and station them in their own Mine.
 
-For each surviving unit in the raiding party, there is a 100% chance they return to Base. This chance is reduced by 20 percentage points for each Nuclear Ankh captured.
+After a successful raid, each survivor rolls one 6-sided die for each Ankh captured. If a 1 is rolled, they die of radiation poisoning. In other words they have a `(5/6)^n` of survival if `n` Ankhs are captured.
 
 ## Cycle Resolution
 
