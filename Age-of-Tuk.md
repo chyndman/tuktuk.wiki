@@ -94,7 +94,3 @@ The `/aot cycle` command causes a new cycle to start. When the cycle starts, pri
 
 1. For each player, if there are two or more primed `/bandit raid` commands to attack that player, all of those commands are canceled entirely (the bandits assigned to the raid revert to defending their base).
 2. Each remaining primed `/bandit raid` command is resolved as a battle (defined in Raiding above).
-
-### Captured Ankhs
-
-If a player's mine is on cooldown when a new cycle starts, and that player also captures Nuclear Anhks in a raid, the captured Ankhs are withheld from irradiating the mine until after the Tuken deposit is mined once.
