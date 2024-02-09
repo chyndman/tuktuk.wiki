@@ -86,7 +86,7 @@ For each Nuclear Ankh you have in a Reactor, ₺200 of the Tukens you would've n
 
 A player (the Attacker) can capture an Ankh when a cycle starts by scheduling a raid on a Reactor of another player (the Defender).
 
-For attacking, use the priming `/bandit raid` command to schedule a raid at the start of the next cycle. A player can only schedule one raid per cycle. You select the number of spearmen and archers to attack with and the Reactor number to target.
+For attacking, use the priming `/bandit raid` command to schedule a raid at the start of the next cycle. You select the number of spearmen and archers to attack with and the Reactor number to target. You can only schedule one raid in a cycle, and only if you have an empty Reactor.
 
 For defending, use the `/bandit guard` command to assign bandits to guard a Reactor. You select the reactor number and the number of spearmen and archers to guard that reactor. You can set any number of bandits on any reactor, but you can't guard an empty reactor.
 
