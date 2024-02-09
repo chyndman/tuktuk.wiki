@@ -56,7 +56,11 @@ To start a new cycle, two players need to use the `/aot cycle` command within 10
 
 ### Base
 
-Your Base is an abstract location which houses your resources and encompasses your Tuken Mine. All Nuclear Ankhs you have are stationed at the Tuken Mine. You cannot possess more than 4 Ankhs. Any bandit units in your army are stationed at your Base.
+Your Base is an abstract location which houses your resources and encompasses your Tuken Mine and its Reactors. Any bandit units in your army are stationed at your Base.
+
+#### Reactors
+
+At your Tuken Mine are four Reactors, numbered 1 through 4. You can have at most four Ankhs at your base and they are always installed in reactors from low to high. For example, if you have three Ankhs, reactors 1, 2, and 3 each have an Ankh installed, while reactor 4 is empty.
 
 ### Joining
 
@@ -76,15 +80,19 @@ As with non-participants, using `/tuken mine` will normally add a random number 
 
 #### Irradiation
 
-For each Nuclear Ankh stationed at your Tuken Mine, ₺200 of the Tukens you would've normally received from mining are irradiated causing 1 Amethyst to be mined instead. The full ₺200 must be available for the conversion to take place. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600. If you have 4 Ankhs but the Tuken yield roll is ₺700, mining yields 3 Amethysts and ₺100.
+For each Nuclear Ankh you have in a Reactor, ₺200 of the Tukens you would've normally received from mining are irradiated causing 1 Amethyst to be mined instead. The full ₺200 must be available for the conversion to take place. For example, if mining without irradiation would yield ₺1,000, mining the deposit irradiated with 2 Anhks will instead yield 2 Amethysts and ₺600. If you have 4 Ankhs but the Tuken yield roll is ₺700, mining yields 3 Amethysts and ₺100.
 
 ### Raiding
 
-Use the priming `/bandit raid` command to schedule an attack another player's base at the start of the next cycle. The player using the command is the Attacker and the other player is the Defender. A player can only schedule one attack per cycle.
+A player (the Attacker) can capture an Ankh when a cycle starts by scheduling a raid on a Reactor of another player (the Defender).
 
-The Attacker specifies the number of spearmen and archers to dispatch to the battle. Any unit at the Defender's base (which aren't staged for an attack of their own) is dispatched to the battle. The battle is resolved by simulating repeated simultaneous turns and ends when one side loses all of their units.
+For attacking, use the priming `/bandit raid` command to schedule a raid at the start of the next cycle. A player can only schedule one raid per cycle. You select the number of spearmen and archers to attack with and the Reactor number to target.
 
-If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units and at least one Attacker unit survives), the raiders capture all Nuclear Anhks stationed in the Defender's Tuken Mine and station them in their own Mine.
+For defending, use the `/bandit guard` command to assign bandits to guard a Reactor. You select the reactor number and the number of spearmen and archers to guard that reactor. You can set any number of bandits on any reactor, but you can't guard an empty reactor.
+
+Of course, the total number of bandits guarding and raiding cannot exceed the number of bandits you have in total. You may leave bandits unassigned. If you have at least one Ankh, unassigned bandits will be assigned to guard reactors at random.
+
+The raid is resolved by simulating a battle of repeated simultaneous turns and ends when one side loses all of their units. If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units and at least one Attacker unit survives), the raiders captures the Ankh in the reactor.
 
 After a successful raid, each survivor rolls one 6-sided die for each Ankh captured. If a 1 is rolled, they die of radiation poisoning. In other words they have a `(5/6)^n` chance of survival if `n` Ankhs are captured.
 
@@ -92,5 +100,5 @@ After a successful raid, each survivor rolls one 6-sided die for each Ankh captu
 
 The `/aot cycle` command causes a new cycle to start. When the cycle starts, primed commands (currently just `/bandit raid` are resolved as follows:
 
-1. For each player, if there are two or more primed `/bandit raid` commands to attack that player, all of those commands are canceled entirely (the bandits assigned to the raid revert to defending their base).
+1. For each player, if there are two or more primed `/bandit raid` commands to attack that player and those command target the same reactor, all of those commands are canceled entirely (the bandits assigned to the raid revert to guarding a random reactor).
 2. Each remaining primed `/bandit raid` command is resolved as a battle (defined in Raiding above).
