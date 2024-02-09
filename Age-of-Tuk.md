@@ -98,7 +98,8 @@ After a successful raid, each survivor rolls one 6-sided die for each Ankh captu
 
 ## Cycle Resolution
 
-The `/aot cycle` command causes a new cycle to start. When the cycle starts, primed commands (currently just `/bandit raid` are resolved as follows:
+The `/aot cycle` command causes a new cycle to start. When the cycle starts, primed commands are resolved as follows:
 
 1. For each player, if there are two or more primed `/bandit raid` commands to attack that player and those command target the same reactor, all of those commands are canceled entirely (the bandits assigned to the raid revert to guarding a random reactor).
 2. Each remaining primed `/bandit raid` command is resolved as a battle (defined in Raiding above).
+3. All `/bandit guard` assignments are cleared (bandits revert to being unassigned).
