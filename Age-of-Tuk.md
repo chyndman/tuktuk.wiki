@@ -68,11 +68,11 @@ Upon joining with `/aot join`, your Tuken balance is reset to ₺1,200 (the mini
 
 ### Ankhtion
 
-Nuclear Ankhs enter the game through a chaotic auction system known as Ankhtion (get it?). Only one Ankh is sold per Ankhtion. The first Ankhtion starts when a second player enters the game with `/aot join`. Use the `/ankhtion view` to check the current price and other status. You can then use `/ankhtion buy` to buy at that price, unless you are at maximum Ankh capacity. Both commands are ephemeral (visible only to the player that uses it).
+Nuclear Ankhs enter the game through a chaotic auction system known as Ankhtion (get it?). Only one Ankh is sold per Ankhtion. The first Ankhtion starts when a second player enters the game with `/aot join`. Use the `/ankhtion view` to check the current price and other status. You can then use `/ankhtion buy` to buy at that price, unless you are at maximum Ankh capacity.
 
-The Ankhtion very roughly follows a Dutch auction system; the price lowers over time but randomly fluctuates on the way down. At the start of the Ankhtion, the initial price is ₺16,000. Over a period of about 36 hours, the price will jump around but trend towards a reserve price of ₺2,000, at which it will stay until purchased.
+The Ankhtion very roughly follows a Dutch auction system; the price lowers over time but randomly fluctuates on the way down. At the start of the Ankhtion, the initial asking price is ₺16,000. Over a period of 36 hours, the price will fluctuate, but it will never exceed the initial asking price, and it will trend towards a reserve price of ₺2,000, at which it will stay until purchased.
 
-There is a cooldown after purchasing the Ankh before the next Anhktion starts, equal to 2 hours per Ankh in play.
+There is a two-hour cooldown after purchasing the Ankh before the next Anhktion starts.
 
 ### Mining
 
