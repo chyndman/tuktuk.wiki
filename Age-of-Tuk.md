@@ -86,15 +86,15 @@ For each Nuclear Ankh you have in a Reactor, ₺200 of the Tukens you would've n
 
 A player (the Attacker) can capture an Ankh when a cycle starts by scheduling a raid on a Reactor of another player (the Defender).
 
-For attacking, use the priming `/bandit raid` command to schedule a raid at the start of the next cycle. You select the number of spearmen and archers to attack with and the Reactor number to target. You can only schedule one raid in a cycle, and only if you have an empty Reactor.
+For attacking, use the priming `/bandit raid` command to schedule a raid at the start of the next cycle. You select the number of spearmen and archers to attack with and the Reactor number to target. You can only schedule one raid in a cycle.
 
 For defending, use the `/bandit guard` command to assign bandits to guard a Reactor. You select the reactor number and the number of spearmen and archers to guard that reactor. You can set any number of bandits on any reactor, but you can't guard an empty reactor.
 
 Of course, the total number of bandits guarding and raiding cannot exceed the number of bandits you have in total. You may leave bandits unassigned. If you have at least one Ankh, unassigned bandits will be assigned to guard reactors at random.
 
-The raid is resolved by simulating a battle of repeated simultaneous turns and ends when one side loses all of their units. If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units and at least one Attacker unit survives), the raiders captures the Ankh in the reactor.
+The raid is resolved by simulating a battle of repeated simultaneous turns and ends when one side loses all of their units. If the raid is repelled (the Defender kills all attacking units), nothing else happens. If the raid succeeds (the Attacker kills all defending units and at least one Attacker unit survives), the raiders capture the Ankh in the reactor if one exists.
 
-After a successful raid, each survivor rolls one 6-sided die for each Ankh captured. If a 1 is rolled, they die of radiation poisoning. In other words they have a `(5/6)^n` chance of survival if `n` Ankhs are captured.
+After a successful raid, if an Ankh was captured, each survivor from the attacking raid rolls a 6-sided die. If a 1 is rolled, they die of radiation poisoning.
 
 ## Cycle Resolution
 
