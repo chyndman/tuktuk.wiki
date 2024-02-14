@@ -35,7 +35,7 @@ Price                 ₺80
 HP                     27
 Dmg to Spearman         2
 Dmg to Archer           2
-Dmg Bonus as Defender  +1
+Dmg Bonus as Defender  +2
 ```
 
 ```
