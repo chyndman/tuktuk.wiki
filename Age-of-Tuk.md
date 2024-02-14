@@ -42,7 +42,7 @@ Dmg Bonus as Defender  +1
 Archer
 -------------------------
 Price                 ₺80
-HP                     11
+HP                     21
 Dmg to Spearman         4
 Dmg to Archer           2
 Dmg Bonus as Attacker  +1
