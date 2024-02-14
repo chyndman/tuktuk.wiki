@@ -31,19 +31,21 @@ A player has a standing army of bandits used for attack and defense. Bandits can
 ```
 Spearman
 -------------------------
-Price                ₺140
-HP                     14
-Dmg to Spearman         1
-Dmg to Archer           1
+Price                 ₺80
+HP                     27
+Dmg to Spearman         2
+Dmg to Archer           2
+Dmg Bonus as Defender  +1
 ```
 
 ```
 Archer
 -------------------------
-Price                ₺172
+Price                 ₺80
 HP                     11
-Dmg to Spearman         2
-Dmg to Archer           1
+Dmg to Spearman         4
+Dmg to Archer           2
+Dmg Bonus as Attacker  +1
 ```
 
 ## Mechanics
